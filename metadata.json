@@ -1,0 +1,6 @@
+{
+  "name": "ROUND OFF",
+  "description": "Your Daily Sales & Offer Calculator for fuel stations. Upload Excel sales reports to calculate transaction-wise 5% and rounded-down offers, export updated Excel/PDF/TXT reports, and share summaries on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
